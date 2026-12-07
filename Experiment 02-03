@@ -1,6 +1,7 @@
 #include <stdio.h>
 int main() {
+ // Single-line comment: printing output using printf()
  printf("Hello, C!\n");
  printf("Welcome to Structured Programming Concepts.\n");
- return 0; 
+ return 0; // Indicates successful program termination
 }
