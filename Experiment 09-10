@@ -1,0 +1,22 @@
+#include <stdio.h>
+// Global variable (accessible throughout the file)
+int globalCount = 100;
+int main() {
+ // Constant declaration
+ const float GRAVITY = 9.81f;
+ // Local variables following clear naming conventions
+ int student_id = 1024;
+ float cgpa = 8.75f;
+ char grade = 'A';
+ printf("Global variable (globalCount) : %d\n", globalCount);
+ printf("Constant (GRAVITY) : %.2f m/s^2\n", GRAVITY);
+ printf("Student ID (int) : %d\n", student_id);
+ printf("CGPA (float) : %.2f\n", cgpa);
+ printf("Grade (char) : %c\n", grade);
+ // Block scope demonstration
+ {
+ int localBlockVar = 42;
+ printf("Inside inner block, localBlockVar = %d\n", localBlockVar);
+ }
+ return 0;
+}
