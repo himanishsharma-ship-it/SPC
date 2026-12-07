@@ -1,0 +1,22 @@
+#include <stdio.h>
+int main() {
+ short int s = 120;
+ int i = -450;
+ unsigned int ui = 450U;
+ long int li = 123456L;
+ float f = 12.5f;
+ double d = 34.75;
+ char c = 'Z';
+ printf("Size of char : %zu byte(s)\n", sizeof(c));
+ printf("Size of short int : %zu byte(s)\n", sizeof(s));
+ printf("Size of int : %zu byte(s)\n", sizeof(i));
+ printf("Size of unsigned int : %zu byte(s)\n", sizeof(ui));
+ printf("Size of long int : %zu byte(s)\n", sizeof(li));
+ printf("Size of float : %zu byte(s)\n", sizeof(f));
+ printf("Size of double : %zu byte(s)\n", sizeof(d));
+ printf("\nSample Arithmetic Operations:\n");
+ printf("ui + s = %u\n", ui + s);
+ printf("d - f = %.2f\n", d - f);
+ printf("s * 2 = %d\n", s * 2);
+ return 0;
+}
