@@ -1,0 +1,16 @@
+#include <stdio.h>
+// Defining symbolic constants and a macro using #define
+#define PI 3.14159
+#define GREETING "Macros and Preprocessor Directives Demo"
+#define SQUARE(x) ((x) * (x))
+int main() {
+ int radius = 5;
+ double area = PI * SQUARE(radius);
+ /* Comments are ignored by the compiler:
+ printf("This line is commented out and will not execute.\n");
+ */
+ printf("%s\n", GREETING);
+ printf("Radius = %d\n", radius);
+ printf("Area of circle (PI * r^2) = %.2f\n", area);
+ return 0;
+}
