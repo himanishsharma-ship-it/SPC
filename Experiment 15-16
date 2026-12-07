@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main() {
+ int n1 = 25, n2 = 42, n3 = 18;
+ int max = (n1 > n2) ? ((n1 > n3) ? n1 : n3) : ((n2 > n3) ? n2 : n3);
+ printf("Numbers: %d, %d, %d\n", n1, n2, n3);
+ printf("Maximum using ternary operator = %d\n\n", max);
+ // Type casting demonstrations
+ int num = 7, denom = 2;
+ float exactDiv = (float)num / denom;
+ int truncated = (int)9.87f;
+ char ch = 'A';
+ int asciiVal = (int)ch;
+ char nextChar = (char)(asciiVal + 2);
+ printf("Type Casting:\n");
+ printf("(float)%d / %d = %.2f\n", num, denom, exactDiv);
+ printf("(int)9.87f = %d\n", truncated);
+ printf("(int)'%c' = %d\n", ch, asciiVal);
+ printf("(char)(%d + 2) = '%c'\n", asciiVal, nextChar);
+ return 0;
+}
